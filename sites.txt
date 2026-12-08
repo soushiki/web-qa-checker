@@ -1,0 +1,11 @@
+# Pages checked in CI: only the author's own sites.
+# 2D portfolio
+https://sebherr.netlify.app/
+https://sebherr.netlify.app/services.html
+https://sebherr.netlify.app/nyc311.html
+https://sebherr.netlify.app/secop.html
+# Data-science portfolio
+https://soushiki.github.io/data-science/
+https://soushiki.github.io/data-science/nyc-311-delays/
+https://soushiki.github.io/data-science/email-uplift/
+https://soushiki.github.io/data-science/gb-electricity-demand/

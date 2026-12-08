@@ -1,0 +1,5 @@
+@supports (display: grid) {
+  @media (prefers-reduced-motion: reduce) {
+    .fade { animation: none; }
+  }
+}

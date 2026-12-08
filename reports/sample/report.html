@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Web QA report</title>
+<style>
+:root{--bg:#ffffff;--fg:#1a1a1a;--link:#0b57d0;--line:#767676}
+@media (prefers-color-scheme: dark){
+:root{--bg:#121212;--fg:#f0f0f0;--link:#8ab4f8;--line:#9a9a9a}
+}
+body{margin:0;background:var(--bg);color:var(--fg);
+font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.5}
+main{max-width:64rem;margin:0 auto;padding:1rem}
+a{color:var(--link)}
+.table-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+caption{text-align:left;font-weight:bold;padding:0.5rem 0}
+th,td{border:1px solid var(--line);padding:0.4rem 0.6rem;text-align:left;vertical-align:top}
+li{margin-bottom:0.4rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Web QA report</h1>
+<p>Generated 2026-12-08T10:03:28+00:00 by web-qa-checker 0.1.0 with axe-core 4.14.1.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Summary table">
+<table>
+<caption>Summary of checked pages</caption>
+<thead><tr><th scope="col">URL</th><th scope="col">HTTP status</th><th scope="col">KB transferred</th><th scope="col">Requests</th><th scope="col">h1</th><th scope="col">axe violations</th><th scope="col">Own findings</th></tr></thead>
+<tbody>
+<tr><td>https://sebherr.netlify.app/</td><td>200</td><td>343.2</td><td>18</td><td>1</td><td>1 serious</td><td>0</td></tr>
+<tr><td>https://sebherr.netlify.app/services.html</td><td>200</td><td>270.8</td><td>14</td><td>1</td><td>1 serious</td><td>0</td></tr>
+<tr><td>https://sebherr.netlify.app/nyc311.html</td><td>200</td><td>320.3</td><td>14</td><td>1</td><td>2 serious</td><td>0</td></tr>
+<tr><td>https://sebherr.netlify.app/secop.html</td><td>200</td><td>316.4</td><td>13</td><td>1</td><td>1 serious</td><td>0</td></tr>
+<tr><td>https://soushiki.github.io/data-science/</td><td>200</td><td>75.2</td><td>5</td><td>2</td><td>2 serious</td><td>3</td></tr>
+<tr><td>https://soushiki.github.io/data-science/nyc-311-delays/</td><td>200</td><td>103.0</td><td>5</td><td>2</td><td>4 serious</td><td>4</td></tr>
+<tr><td>https://soushiki.github.io/data-science/email-uplift/</td><td>200</td><td>131.0</td><td>6</td><td>2</td><td>3 serious</td><td>4</td></tr>
+<tr><td>https://soushiki.github.io/data-science/gb-electricity-demand/</td><td>200</td><td>129.4</td><td>5</td><td>2</td><td>3 serious</td><td>4</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Checks table">
+<table>
+<caption>Checks per page</caption>
+<thead><tr><th scope="col">URL</th><th scope="col">Title</th><th scope="col">Description</th><th scope="col">Canonical</th><th scope="col">Open Graph</th><th scope="col">One h1</th><th scope="col">Image alt</th><th scope="col">Reduced motion</th><th scope="col">HTTP ok</th></tr></thead>
+<tbody>
+<tr><td>https://sebherr.netlify.app/</td><td>pass</td><td>pass</td><td>pass</td><td>pass</td><td>pass</td><td>pass</td><td>pass</td><td>pass</td></tr>
+<tr><td>https://sebherr.netlify.app/services.html</td><td>pass</td><td>pass</td><td>pass</td><td>pass</td><td>pass</td><td>pass</td><td>pass</td><td>pass</td></tr>
+<tr><td>https://sebherr.netlify.app/nyc311.html</td><td>pass</td><td>pass</td><td>pass</td><td>pass</td><td>pass</td><td>pass</td><td>pass</td><td>pass</td></tr>
+<tr><td>https://sebherr.netlify.app/secop.html</td><td>pass</td><td>pass</td><td>pass</td><td>pass</td><td>pass</td><td>pass</td><td>pass</td><td>pass</td></tr>
+<tr><td>https://soushiki.github.io/data-science/</td><td>pass</td><td>pass</td><td>fail</td><td>pass</td><td>fail</td><td>pass</td><td>fail</td><td>pass</td></tr>
+<tr><td>https://soushiki.github.io/data-science/nyc-311-delays/</td><td>pass</td><td>pass</td><td>fail</td><td>fail</td><td>fail</td><td>pass</td><td>fail</td><td>pass</td></tr>
+<tr><td>https://soushiki.github.io/data-science/email-uplift/</td><td>pass</td><td>pass</td><td>fail</td><td>fail</td><td>fail</td><td>pass</td><td>fail</td><td>pass</td></tr>
+<tr><td>https://soushiki.github.io/data-science/gb-electricity-demand/</td><td>pass</td><td>pass</td><td>fail</td><td>fail</td><td>fail</td><td>pass</td><td>fail</td><td>pass</td></tr>
+</tbody>
+</table>
+</div>
+<h2>https://sebherr.netlify.app/</h2>
+<p>Title: Sebastian Herrera · Portfolio</p>
+<ul>
+<li><strong>serious</strong>: axe <a href="https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI" rel="noopener">label-content-name-mismatch</a>: Elements must have their visible text as part of their accessible name (1 node(s)) on: .lang-toggle</li>
+</ul>
+<h2>https://sebherr.netlify.app/services.html</h2>
+<p>Title: Servicios · Sebastian Herrera</p>
+<ul>
+<li><strong>serious</strong>: axe <a href="https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI" rel="noopener">label-content-name-mismatch</a>: Elements must have their visible text as part of their accessible name (1 node(s)) on: .lang-toggle</li>
+</ul>
+<h2>https://sebherr.netlify.app/nyc311.html</h2>
+<p>Title: Un robot que llama cada mañana a la línea de quejas de Nueva York · Sebastian Herrera</p>
+<ul>
+<li><strong>serious</strong>: axe <a href="https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI" rel="noopener">label-content-name-mismatch</a>: Elements must have their visible text as part of their accessible name (1 node(s)) on: .lang-toggle</li>
+<li><strong>serious</strong>: axe <a href="https://dequeuniversity.com/rules/axe/4.14/listitem?application=axeAPI" rel="noopener">listitem</a>: &lt;li&gt; elements must be contained in a &lt;ul&gt; or &lt;ol&gt; (3 node(s)) on: .stat:nth-child(1), .stat:nth-child(2), .stat:nth-child(3)</li>
+</ul>
+<h2>https://sebherr.netlify.app/secop.html</h2>
+<p>Title: El número escondido en la letra pequeña · Sebastian Herrera</p>
+<ul>
+<li><strong>serious</strong>: axe <a href="https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI" rel="noopener">label-content-name-mismatch</a>: Elements must have their visible text as part of their accessible name (1 node(s)) on: .lang-toggle</li>
+</ul>
+<h2>https://soushiki.github.io/data-science/</h2>
+<p>Title: Data Science Portfolio</p>
+<ul>
+<li><strong>moderate</strong>: Page has 2 h1 elements (1 visible) (expected 1).</li>
+<li><strong>moderate</strong>: No prefers-reduced-motion rule found in the stylesheets.</li>
+<li><strong>minor</strong>: Page has no canonical link.</li>
+<li><strong>serious</strong>: axe <a href="https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI" rel="noopener">color-contrast</a>: Elements must meet minimum color contrast ratio thresholds (5 node(s)) on: .eyebrow:nth-child(1), span[data-c=&quot;es&quot;], a[href=&quot;nyc-311-delays/?lang=en&quot;] &gt; .stat:nth-child(1)</li>
+<li><strong>serious</strong>: axe <a href="https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI" rel="noopener">label-content-name-mismatch</a>: Elements must have their visible text as part of their accessible name (1 node(s)) on: #langbtn</li>
+</ul>
+<h2>https://soushiki.github.io/data-science/nyc-311-delays/</h2>
+<p>Title: NYC 311 Delays</p>
+<ul>
+<li><strong>moderate</strong>: Page has 2 h1 elements (1 visible) (expected 1).</li>
+<li><strong>moderate</strong>: No prefers-reduced-motion rule found in the stylesheets.</li>
+<li><strong>minor</strong>: Page has no canonical link.</li>
+<li><strong>minor</strong>: Missing Open Graph tags: og:title, og:description, og:image.</li>
+<li><strong>serious</strong>: axe <a href="https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI" rel="noopener">color-contrast</a>: Elements must meet minimum color contrast ratio thresholds (5 node(s)) on: .eyebrow[data-l=&quot;en&quot;], span[data-c=&quot;es&quot;], .card:nth-child(1) &gt; .n &gt; span[data-l=&quot;en&quot;]</li>
+<li><strong>serious</strong>: axe <a href="https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI" rel="noopener">label-content-name-mismatch</a>: Elements must have their visible text as part of their accessible name (1 node(s)) on: #langbtn</li>
+<li><strong>serious</strong>: axe <a href="https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI" rel="noopener">scrollable-region-focusable</a>: Scrollable region must have keyboard access (2 node(s)) on: #t_s1, #t_s2</li>
+<li><strong>serious</strong>: axe <a href="https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=axeAPI" rel="noopener">svg-img-alt</a>: &lt;svg&gt; elements with an img or image role must have alternative text (7 node(s)) on: #c_types &gt; svg[viewBox=&quot;0 0 480 448&quot;], #c_p75 &gt; svg[viewBox=&quot;0 0 480 448&quot;], svg[viewBox=&quot;0 0 480 320&quot;]</li>
+</ul>
+<h2>https://soushiki.github.io/data-science/email-uplift/</h2>
+<p>Title: Email Uplift Test</p>
+<ul>
+<li><strong>moderate</strong>: Page has 2 h1 elements (1 visible) (expected 1).</li>
+<li><strong>moderate</strong>: No prefers-reduced-motion rule found in the stylesheets.</li>
+<li><strong>minor</strong>: Page has no canonical link.</li>
+<li><strong>minor</strong>: Missing Open Graph tags: og:title, og:description, og:image.</li>
+<li><strong>serious</strong>: axe <a href="https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI" rel="noopener">color-contrast</a>: Elements must meet minimum color contrast ratio thresholds (5 node(s)) on: .eyebrow[data-l=&quot;en&quot;], span[data-c=&quot;es&quot;], .card:nth-child(1) &gt; .n &gt; span[data-l=&quot;en&quot;]</li>
+<li><strong>serious</strong>: axe <a href="https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI" rel="noopener">label-content-name-mismatch</a>: Elements must have their visible text as part of their accessible name (1 node(s)) on: #langbtn</li>
+<li><strong>serious</strong>: axe <a href="https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=axeAPI" rel="noopener">svg-img-alt</a>: &lt;svg&gt; elements with an img or image role must have alternative text (6 node(s)) on: svg[viewBox=&quot;0 0 480 206&quot;], svg[viewBox=&quot;0 0 960 246&quot;], svg[viewBox=&quot;0 0 480 110&quot;]</li>
+</ul>
+<h2>https://soushiki.github.io/data-science/gb-electricity-demand/</h2>
+<p>Title: GB Demand Forecast</p>
+<ul>
+<li><strong>moderate</strong>: Page has 2 h1 elements (1 visible) (expected 1).</li>
+<li><strong>moderate</strong>: No prefers-reduced-motion rule found in the stylesheets.</li>
+<li><strong>minor</strong>: Page has no canonical link.</li>
+<li><strong>minor</strong>: Missing Open Graph tags: og:title, og:description, og:image.</li>
+<li><strong>serious</strong>: axe <a href="https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI" rel="noopener">color-contrast</a>: Elements must meet minimum color contrast ratio thresholds (7 node(s)) on: .eyebrow[data-l=&quot;en&quot;], span[data-c=&quot;es&quot;], #t_hh &gt; table &gt; tbody &gt; .hl &gt; td:nth-child(1) &gt; .tag</li>
+<li><strong>serious</strong>: axe <a href="https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI" rel="noopener">label-content-name-mismatch</a>: Elements must have their visible text as part of their accessible name (1 node(s)) on: #langbtn</li>
+<li><strong>serious</strong>: axe <a href="https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=axeAPI" rel="noopener">svg-img-alt</a>: &lt;svg&gt; elements with an img or image role must have alternative text (6 node(s)) on: #c_temp &gt; svg[viewBox=&quot;0 0 480 300&quot;], #c_duck &gt; svg[viewBox=&quot;0 0 480 300&quot;], svg[viewBox=&quot;0 0 960 300&quot;]</li>
+</ul>
+</main>
+</body>
+</html>

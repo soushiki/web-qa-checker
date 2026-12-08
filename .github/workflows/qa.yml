@@ -1,0 +1,63 @@
+name: Web QA
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 12 * * 1" # Mondays 12:00 UTC
+
+permissions:
+  contents: read
+
+concurrency:
+  group: web-qa-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install
+        run: |
+          python -m pip install -e ".[dev]"
+          python -m playwright install --with-deps chromium
+      - name: Lint
+        run: ruff check .
+      - name: Tests
+        run: pytest -q
+
+  audit:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install
+        run: |
+          python -m pip install .
+          python -m playwright install --with-deps chromium
+      - name: Check the sites
+        # --fail-on none: the report is the result; set "serious" to make the job fail on gaps.
+        run: webqa -f sites.txt -o reports/latest --fail-on none
+      - name: Job summary
+        if: always()
+        run: |
+          if [ -f reports/latest/report.md ]; then cat reports/latest/report.md >> "$GITHUB_STEP_SUMMARY"; fi
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: web-qa-report
+          path: reports/latest/
+          retention-days: 30

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "web-qa-checker"
+version = "0.1.0"
+description = "Checks web pages for SEO head tags, accessibility (axe-core), page weight and reduced motion."
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = ["playwright>=1.55"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.15"]
+
+[project.scripts]
+webqa = "webqa.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/webqa"]
+include = ["src/webqa/vendor/*", "src/webqa/*.js", "src/webqa/*.py"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["browser: tests that start Chromium"]

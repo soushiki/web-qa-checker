@@ -1,0 +1,6 @@
+body { color: #1a1a1a; background: #ffffff; font-family: sans-serif; }
+.fade { animation: fade 1s; }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .fade { animation: none; }
+}

@@ -1,0 +1,394 @@
+{
+  "meta": {
+    "generated_at": "2026-12-08T10:03:28+00:00",
+    "tool_version": "0.1.0",
+    "axe_version": "4.14.1"
+  },
+  "results": [
+    {
+      "url": "https://sebherr.netlify.app/",
+      "final_url": "https://sebherr.netlify.app/",
+      "status": 200,
+      "title": "Sebastian Herrera · Portfolio",
+      "weight_bytes": 351432,
+      "requests": 18,
+      "h1_count": 1,
+      "findings": [],
+      "axe_violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "nodes": 1,
+          "targets": [
+            ".lang-toggle"
+          ]
+        }
+      ],
+      "error": ""
+    },
+    {
+      "url": "https://sebherr.netlify.app/services.html",
+      "final_url": "https://sebherr.netlify.app/services.html",
+      "status": 200,
+      "title": "Servicios · Sebastian Herrera",
+      "weight_bytes": 277328,
+      "requests": 14,
+      "h1_count": 1,
+      "findings": [],
+      "axe_violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "nodes": 1,
+          "targets": [
+            ".lang-toggle"
+          ]
+        }
+      ],
+      "error": ""
+    },
+    {
+      "url": "https://sebherr.netlify.app/nyc311.html",
+      "final_url": "https://sebherr.netlify.app/nyc311.html",
+      "status": 200,
+      "title": "Un robot que llama cada mañana a la línea de quejas de Nueva York · Sebastian Herrera",
+      "weight_bytes": 327938,
+      "requests": 14,
+      "h1_count": 1,
+      "findings": [],
+      "axe_violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "nodes": 1,
+          "targets": [
+            ".lang-toggle"
+          ]
+        },
+        {
+          "id": "listitem",
+          "impact": "serious",
+          "help": "<li> elements must be contained in a <ul> or <ol>",
+          "help_url": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axeAPI",
+          "nodes": 3,
+          "targets": [
+            ".stat:nth-child(1)",
+            ".stat:nth-child(2)",
+            ".stat:nth-child(3)"
+          ]
+        }
+      ],
+      "error": ""
+    },
+    {
+      "url": "https://sebherr.netlify.app/secop.html",
+      "final_url": "https://sebherr.netlify.app/secop.html",
+      "status": 200,
+      "title": "El número escondido en la letra pequeña · Sebastian Herrera",
+      "weight_bytes": 323944,
+      "requests": 13,
+      "h1_count": 1,
+      "findings": [],
+      "axe_violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "nodes": 1,
+          "targets": [
+            ".lang-toggle"
+          ]
+        }
+      ],
+      "error": ""
+    },
+    {
+      "url": "https://soushiki.github.io/data-science/",
+      "final_url": "https://soushiki.github.io/data-science/?lang=en",
+      "status": 200,
+      "title": "Data Science Portfolio",
+      "weight_bytes": 77054,
+      "requests": 5,
+      "h1_count": 2,
+      "findings": [
+        {
+          "check": "canonical",
+          "severity": "minor",
+          "message": "Page has no canonical link.",
+          "detail": ""
+        },
+        {
+          "check": "h1",
+          "severity": "moderate",
+          "message": "Page has 2 h1 elements (1 visible) (expected 1).",
+          "detail": ""
+        },
+        {
+          "check": "reduced-motion",
+          "severity": "moderate",
+          "message": "No prefers-reduced-motion rule found in the stylesheets.",
+          "detail": ""
+        }
+      ],
+      "axe_violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "nodes": 5,
+          "targets": [
+            ".eyebrow:nth-child(1)",
+            "span[data-c=\"es\"]",
+            "a[href=\"nyc-311-delays/?lang=en\"] > .stat:nth-child(1)"
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "nodes": 1,
+          "targets": [
+            "#langbtn"
+          ]
+        }
+      ],
+      "error": ""
+    },
+    {
+      "url": "https://soushiki.github.io/data-science/nyc-311-delays/",
+      "final_url": "https://soushiki.github.io/data-science/nyc-311-delays/?lang=en",
+      "status": 200,
+      "title": "NYC 311 Delays",
+      "weight_bytes": 105452,
+      "requests": 5,
+      "h1_count": 2,
+      "findings": [
+        {
+          "check": "canonical",
+          "severity": "minor",
+          "message": "Page has no canonical link.",
+          "detail": ""
+        },
+        {
+          "check": "og",
+          "severity": "minor",
+          "message": "Missing Open Graph tags: og:title, og:description, og:image.",
+          "detail": ""
+        },
+        {
+          "check": "h1",
+          "severity": "moderate",
+          "message": "Page has 2 h1 elements (1 visible) (expected 1).",
+          "detail": ""
+        },
+        {
+          "check": "reduced-motion",
+          "severity": "moderate",
+          "message": "No prefers-reduced-motion rule found in the stylesheets.",
+          "detail": ""
+        }
+      ],
+      "axe_violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "nodes": 5,
+          "targets": [
+            ".eyebrow[data-l=\"en\"]",
+            "span[data-c=\"es\"]",
+            ".card:nth-child(1) > .n > span[data-l=\"en\"]"
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "nodes": 1,
+          "targets": [
+            "#langbtn"
+          ]
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "help": "Scrollable region must have keyboard access",
+          "help_url": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+          "nodes": 2,
+          "targets": [
+            "#t_s1",
+            "#t_s2"
+          ]
+        },
+        {
+          "id": "svg-img-alt",
+          "impact": "serious",
+          "help": "<svg> elements with an img or image role must have alternative text",
+          "help_url": "https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=axeAPI",
+          "nodes": 7,
+          "targets": [
+            "#c_types > svg[viewBox=\"0 0 480 448\"]",
+            "#c_p75 > svg[viewBox=\"0 0 480 448\"]",
+            "svg[viewBox=\"0 0 480 320\"]"
+          ]
+        }
+      ],
+      "error": ""
+    },
+    {
+      "url": "https://soushiki.github.io/data-science/email-uplift/",
+      "final_url": "https://soushiki.github.io/data-science/email-uplift/?lang=en",
+      "status": 200,
+      "title": "Email Uplift Test",
+      "weight_bytes": 134176,
+      "requests": 6,
+      "h1_count": 2,
+      "findings": [
+        {
+          "check": "canonical",
+          "severity": "minor",
+          "message": "Page has no canonical link.",
+          "detail": ""
+        },
+        {
+          "check": "og",
+          "severity": "minor",
+          "message": "Missing Open Graph tags: og:title, og:description, og:image.",
+          "detail": ""
+        },
+        {
+          "check": "h1",
+          "severity": "moderate",
+          "message": "Page has 2 h1 elements (1 visible) (expected 1).",
+          "detail": ""
+        },
+        {
+          "check": "reduced-motion",
+          "severity": "moderate",
+          "message": "No prefers-reduced-motion rule found in the stylesheets.",
+          "detail": ""
+        }
+      ],
+      "axe_violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "nodes": 5,
+          "targets": [
+            ".eyebrow[data-l=\"en\"]",
+            "span[data-c=\"es\"]",
+            ".card:nth-child(1) > .n > span[data-l=\"en\"]"
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "nodes": 1,
+          "targets": [
+            "#langbtn"
+          ]
+        },
+        {
+          "id": "svg-img-alt",
+          "impact": "serious",
+          "help": "<svg> elements with an img or image role must have alternative text",
+          "help_url": "https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=axeAPI",
+          "nodes": 6,
+          "targets": [
+            "svg[viewBox=\"0 0 480 206\"]",
+            "svg[viewBox=\"0 0 960 246\"]",
+            "svg[viewBox=\"0 0 480 110\"]"
+          ]
+        }
+      ],
+      "error": ""
+    },
+    {
+      "url": "https://soushiki.github.io/data-science/gb-electricity-demand/",
+      "final_url": "https://soushiki.github.io/data-science/gb-electricity-demand/?lang=en",
+      "status": 200,
+      "title": "GB Demand Forecast",
+      "weight_bytes": 132553,
+      "requests": 5,
+      "h1_count": 2,
+      "findings": [
+        {
+          "check": "canonical",
+          "severity": "minor",
+          "message": "Page has no canonical link.",
+          "detail": ""
+        },
+        {
+          "check": "og",
+          "severity": "minor",
+          "message": "Missing Open Graph tags: og:title, og:description, og:image.",
+          "detail": ""
+        },
+        {
+          "check": "h1",
+          "severity": "moderate",
+          "message": "Page has 2 h1 elements (1 visible) (expected 1).",
+          "detail": ""
+        },
+        {
+          "check": "reduced-motion",
+          "severity": "moderate",
+          "message": "No prefers-reduced-motion rule found in the stylesheets.",
+          "detail": ""
+        }
+      ],
+      "axe_violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "nodes": 7,
+          "targets": [
+            ".eyebrow[data-l=\"en\"]",
+            "span[data-c=\"es\"]",
+            "#t_hh > table > tbody > .hl > td:nth-child(1) > .tag"
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "nodes": 1,
+          "targets": [
+            "#langbtn"
+          ]
+        },
+        {
+          "id": "svg-img-alt",
+          "impact": "serious",
+          "help": "<svg> elements with an img or image role must have alternative text",
+          "help_url": "https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=axeAPI",
+          "nodes": 6,
+          "targets": [
+            "#c_temp > svg[viewBox=\"0 0 480 300\"]",
+            "#c_duck > svg[viewBox=\"0 0 480 300\"]",
+            "svg[viewBox=\"0 0 960 300\"]"
+          ]
+        }
+      ],
+      "error": ""
+    }
+  ]
+}
