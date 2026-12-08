@@ -7,7 +7,9 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
-os.environ.setdefault("PLAYWRIGHT_BROWSERS_PATH", str(ROOT / ".pw-browsers"))
+# Local browsers folder (this PC); CI installs Chromium in Playwright's default place.
+if (ROOT / ".pw-browsers").is_dir():
+    os.environ.setdefault("PLAYWRIGHT_BROWSERS_PATH", str(ROOT / ".pw-browsers"))
 
 FIXTURES = Path(__file__).parent / "fixtures"
 
