@@ -1,0 +1,34 @@
+# secrets (user rule)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+key.properties
+*credentials*.json
+*service-account*.json
+.npmrc
+
+# Claude notes live in claude-notes
+CLAUDE.md
+.claude/
+docs/sdlc/
+docs/research/
+
+# Python / tools
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.pw-browsers/
+
+# run output (the committed sample lives in reports/sample/)
+reports/*
+!reports/sample/
